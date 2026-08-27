@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="assessment2526.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:assessment2526"
+    Title="assessment2526"
+    Shell.FlyoutBehavior=" Disabled ">
+    <TabBar>
+
+        <ShellContent
+            Title="Home"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Icon="{ OnPlatform Default='home_page.png ' , iOS= 'home_page_ios.png ' , MacCatalyst='home_page_ios.png '}" 
+            Route="MainPage"
+              />
+        <ShellContent
+            Title="SignUp"
+            ContentTemplate="{DataTemplate local:NotePage}"
+           Icon="{ OnPlatform Default='login.png ' , iOS= 'login.png ' , MacCatalyst='icon_notes_ios.png '}" 
+            Route="NotePage"
+            />
+        <ShellContent
+        Title="Finance"
+        ContentTemplate="{DataTemplate local:FinancePage}"
+       Icon="{ OnPlatform Default='finance.png' , iOS= 'finance_ios.png ' , MacCatalyst='finance_ios.png '}" 
+        Route="FinancePage"
+        />
+
+        <ShellContent
+         Title="Bill calendar"
+         ContentTemplate="{DataTemplate local:CalendarPage}"
+        Icon="{ OnPlatform Default='calendar.png' , iOS= 'calendar_ios.png ' , MacCatalyst='calendar_ios.png '}" 
+         Route="CalendarPage"
+         />
+
+        <ShellContent
+        Title="AboutUs"
+        ContentTemplate="{DataTemplate local:AboutPage}"
+          Icon="{ OnPlatform Default='info_google.png ' , iOS= 'icon_google_ios.png ' , MacCatalyst='icon_google_ios.png '}" />
+    </TabBar>
+
+</Shell>

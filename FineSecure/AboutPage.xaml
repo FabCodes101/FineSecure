@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="assessment2526.AboutPage"
+             Title="About">
+
+    <Grid>
+
+        <Image Source="budget_f.jpg"
+        Aspect="AspectFill"
+        Opacity="0.2"
+        HorizontalOptions="Fill"
+        VerticalOptions="Fill" />
+
+        <ScrollView>
+        <VerticalStackLayout Spacing="15" Margin="20">
+
+            <!-- Header -->
+            <HorizontalStackLayout Spacing="10">
+
+                <Image
+                    Source="logo_1.png"
+                    HeightRequest="60"
+                    SemanticProperties.Description="App icon"/>
+
+                <VerticalStackLayout>
+                    <Label 
+                        Text="Finance information"
+                        FontSize="24"
+                        FontAttributes="Bold"/>
+
+                    <Label 
+                        Text="V 2026.1"
+                        FontSize="14"
+                        TextColor="Gray"/>
+                </VerticalStackLayout>
+
+            </HorizontalStackLayout>
+
+           
+            <Label 
+                Text="About This App"
+                FontAttributes="Bold"
+                FontSize="18"/>
+
+                <Label x:Name="description"
+                       Text="Finance Notes helps users track their spending and manage their personal budget. By recording income and expenses, users can understand where their money goes and improve their financial habits."
+                       LineBreakMode="WordWrap"/>
+
+                <Button ImageSource="mic.png"
+                        Clicked="TextTo_speech"
+                        BackgroundColor="LightCyan"
+                        HorizontalOptions="Center"
+                        Margin="0,10,0,20"/>
+                <Label 
+                Text="Features"
+                FontAttributes="Bold"
+                FontSize="18"/>
+
+            <Label Text="• Track daily expenses"/>
+            <Label Text="• Record income"/>
+            <Label Text="• Create monthly budgets"/>
+            <Label Text="• Monitor spending habits"/>
+
+           
+            <Label 
+                Text="Budget Tip"
+                FontAttributes="Bold"
+                FontSize="18"/>
+
+            <Label 
+                Text="A popular budgeting strategy is the 50/30/20 rule: 50% of income for needs, 30% for wants, and 20% for savings."
+                LineBreakMode="WordWrap"/>
+
+           
+            <Label 
+                Text="Developer"
+                FontAttributes="Bold"
+                FontSize="18"/>
+
+            <Label Text="Created by: Fabio Fernandes"/>
+            <Label Text="FabiosFineSecure"/>
+             <Label Text="want to know more click button below!!"
+                    FontAttributes="Bold"
+                    FontSize="18"
+                    HorizontalTextAlignment="Center"
+                />
+              
+            
+            <Button
+                Text="meet an advisor physically"
+                Clicked="LearnMore_Clicked"
+                BackgroundColor="DarkGreen"
+                HorizontalOptions="Center"
+                Margin="0,10,0,20"/>
+                <Label
+                  Text="© 2026  Fabio Fernandes – FineSecure "
+                  FontSize="12"
+                  TextColor="black"
+                  HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+    </ScrollView>
+
+    </Grid>
+
+</ContentPage>

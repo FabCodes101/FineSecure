@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="assessment2526.MainPage"
+             Title= "Get started">
+    
+    <Grid>
+
+        <Image Source="budget_f.jpg"
+               Aspect="AspectFill"
+               Opacity="0.2"
+               HorizontalOptions="Fill"
+               VerticalOptions="Fill" />
+
+        <ScrollView>
+        <VerticalStackLayout
+            Padding="30,8"
+            Spacing="15">
+            <Image
+                Source="logo_1.png"
+                HeightRequest="300"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+
+            <Label
+                Text="Fabios Future Finance"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Welcome to the best Finance app..."
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            
+                <Button x:Name="StartBtn"
+                    Text="start budgeting"
+                    BackgroundColor="AliceBlue"
+                     TextColor="black"
+                    SemanticProperties.Hint="Navigates to the sign up page"
+                    Clicked="OnStartClicked" 
+                    HorizontalOptions="Fill" />
+
+                <ProgressBar Progress="0.5"
+             ProgressColor="Green"
+             SemanticProperties.Description="Download progress" />
+
+                <Label
+                    Text="© 2026  Fabio Fernandes – FineSecure "
+                    FontSize="12"
+                    TextColor="black"
+                    HorizontalOptions="Center"/>    
+
+            </VerticalStackLayout>
+   
+    </ScrollView>
+
+    </Grid>
+</ContentPage>

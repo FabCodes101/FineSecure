@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="assessment2526.CalendarPage"
+             Title="Bill Calendar Reminder">
+   
+    
+    
+    <VerticalStackLayout Padding="20" Spacing="15" >
+
+            <Label Text="Add New Bill and Never forget whats upcoming" 
+                   FontSize="20" 
+                   FontAttributes="Bold" />
+
+            <DatePicker x:Name="BillDatePicker"
+                        />
+
+            <Entry x:Name="BillNoteEntry" 
+                   Placeholder="Enter bill (e.g., Electric - £50)" />
+
+            <Button Text="Save Bill/Event" 
+                    Clicked="OnAddBillClicked" 
+                    BackgroundColor="Green"
+                    TextColor="White"  />
+
+            <BoxView HeightRequest="1" 
+                     Color="Gray" 
+                     Margin="0,10" />
+
+            <Label Text="Upcoming Bills" 
+                   FontSize="18" 
+                   FontAttributes="Bold" />
+
+        <CollectionView x:Name="BillsCollectionView">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Margin="0,0,0,10" 
+                    Padding="15" 
+                    StrokeShape="RoundRectangle 8" 
+                    Background="#2C2C2C"
+                    StrokeThickness="0">
+                        <HorizontalStackLayout Spacing="15">
+                            <Label Text="{Binding Date, StringFormat='{}{0:MMM dd, yyyy}'}" 
+                           FontAttributes="Bold" 
+                           TextColor="LightBlue"
+                           VerticalOptions="Center" />
+                            <Label Text="{Binding Note}" 
+                           TextColor="White"
+                           VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

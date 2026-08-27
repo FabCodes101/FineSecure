@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="assessment2526.NotePage"
+             Title="Account Portal">
+    <Grid>
+        <Image Source="budget_f.jpg"
+           Aspect="AspectFill"
+           Opacity="0.2"
+           HorizontalOptions="Fill"
+           VerticalOptions="Fill" />
+        <VerticalStackLayout Spacing="15" Margin="20" VerticalOptions="Center">
+
+        <Label Text="Welcome to  FINEsecure" 
+               FontSize="24" 
+               HorizontalOptions="Center" 
+               FontAttributes="Bold"/>
+
+        <Entry x:Name="EmailEntry" 
+               Placeholder="Enter your email" 
+               Keyboard="Email" />
+
+        <Entry x:Name="PasswordEntry" 
+               Placeholder="Enter your password" 
+               IsPassword="True" />
+
+        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="10" RowSpacing="10">
+
+            <Button Grid.Column="0" 
+                    Text="Log In" 
+                    Clicked="OnLoginClicked" 
+                    BackgroundColor="DarkGray" />
+
+            <Button Grid.Column="1" 
+                    Text="Create Account" 
+                    Clicked="OnSignUpClicked" 
+                    BackgroundColor="SteelBlue" />
+
+            <Button Grid.Row="1" 
+                    Grid.ColumnSpan="2" 
+                    Text="Delete Account" 
+                    Clicked="OnDeleteClicked" 
+                    BackgroundColor="IndianRed" />
+        </Grid>
+       
+        <Image Source="logo_1.png" 
+               HeightRequest="200" 
+               Aspect="AspectFit" 
+               Margin="0,20,0,0" />
+
+    </VerticalStackLayout>
+    </Grid>
+</ContentPage>

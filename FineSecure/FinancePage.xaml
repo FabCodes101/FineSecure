@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="assessment2526.FinancePage"
+             Title="FinancePage">
+    <Grid>
+
+        <Image Source="budget_f.png"
+           Aspect="AspectFill"
+           Opacity="0.2"
+           HorizontalOptions="Fill"
+           VerticalOptions="Fill" />
+        
+       
+            <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="30" >
+
+            <Label Text="Monthly Budget Tracker" 
+                   FontSize="26" 
+                   FontAttributes="Bold" 
+                   TextColor="Green"
+                   HorizontalOptions="Center" />
+
+            <VerticalStackLayout Spacing="12">
+                <Label Text="Monthly Salary" FontAttributes="Bold" />
+                <Entry x:Name="SalaryEntry" Placeholder="e.g. £2500" Keyboard="Numeric" />
+
+                <Label Text="Bills" FontAttributes="Bold" />
+                <Entry x:Name="BillsEntry" Placeholder="e.g. water , electricity, gas £500" Keyboard="Numeric" />
+
+                <Label Text="Subscriptions" FontAttributes="Bold" />
+                <Entry x:Name="SubsEntry" Placeholder="e.g. £50" Keyboard="Numeric" />
+
+                <Label Text="Groceries" FontAttributes="Bold" />
+                <Entry x:Name="GroceriesEntry" Placeholder="e.g. £200" Keyboard="Numeric" />
+
+                <Label Text="Car Payments" FontAttributes="Bold" />
+                <Entry x:Name="CarEntry" Placeholder="e.g. £300" Keyboard="Numeric" />
+            </VerticalStackLayout>
+
+            
+            <Button Text="Calculate Remaining Savings"
+                    Clicked="OnCalculateClicked"
+                    BackgroundColor="green"
+                    TextColor="White"
+                    HeightRequest="50"
+                    CornerRadius="10" />
+
+            
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="Left to Save:" 
+                           FontSize="18" 
+                           HorizontalOptions="Center" />
+                    <Label x:Name="ResultLabel" 
+                           Text="£0.00" 
+                           FontSize="36" 
+                           FontAttributes="Bold" 
+                           TextColor="Green" 
+                           HorizontalOptions="Center" />
+                </VerticalStackLayout>
+            
+
+        </VerticalStackLayout>
+     </ScrollView>
+
+    </Grid>
+</ContentPage>
